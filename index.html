@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav id="sidebar">
+        <ul >
+            <li>
+                <span class="logo">CodeNest</span>
+                <button onclick=toggleSidebar() id="toggle-btn">
+                    <i class="fi fi-rr-angle-double-small-left"></i>
+                </button>
+            </li>
+            <li class="active"><a href="index.html">
+                <i class="fi fi-rr-house-chimney"></i>
+                <span>Home</span>
+            </a></li>
+            <li><a href="dhashboard.html">
+                <i class="fi fi-rr-apps"></i>
+                <span>Dashboard</span>
+            </a></li>
+            <li>
+            <button onclick=toggleSubMenu(this) class="dropdown-btn">
+                <i class="fi fi-rr-document"></i>
+                <span>Create</span>
+                <i class="fi fi-rr-angle-small-down"></i>
+            </button>
+            <ul class="sub-menu">
+                <div>
+                    <li><a href="#">Folder</a></li>
+                <li><a href="#">Document</a></li>
+                <li><a href="#">Project</a></li>
+                </div>
+                
+            </ul>
+            </li>
+
+            <li>
+            <button onclick=toggleSubMenu(this) class="dropdown-btn">
+                <i class="fi fi-rr-task-checklist"></i>
+                <span>Todo-Lists</span>
+                <i class="fi fi-rr-angle-small-down"></i>
+            </button>
+            <ul class="sub-menu">
+                <div>
+                    <li><a href="#">Work</a></li>
+                <li><a href="#">Private</a></li>
+                <li><a href="#">Coding</a></li>
+                <li><a href="#">Gardening</a></li>
+                <li><a href="#">School</a></li>
+                </div>
+                
+            </ul>
+            </li>
+
+            <li><a href="calendar.html">
+                <i class="fi fi-rr-calendar-clock"></i>
+                <span>Calendar</span>
+            </a></li>
+            <li><a href="profile.html">
+                <i class="fi fi-rr-user"></i>
+                <span>Profile</span>
+            </a></li>
+        </ul>
+    </nav>
+    <main>
+        <div class="container">
+            <h2>Hello World</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur magni alias eos eveniet reiciendis at!</p>
+        </div>
+        <div class="container">
+            <h2>Example Heading</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur magni alias eos eveniet reiciendis at!</p>
+        </div>
+        <div class="container">
+            <h2>Hello World</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi reiciendis, ullam doloremque eaque pariatur tenetur ipsa cum voluptatibus, optio quam nisi architecto delectus, voluptas in obcaecati accusamus culpa earum ratione? Natus cupiditate optio nobis modi rem quis vero veritatis officiis. Fuga, unde. Autem, sapiente dignissimos repellendus, deserunt, ducimus quo voluptatem modi eos itaque asperiores officiis incidunt temporibus quod? Aliquam, est magnam doloremque obcaecati similique a ex eius accusamus! Ipsa rem dolorum, tempore aliquid mollitia eius, magni dolores iusto hic, laboriosam quas excepturi qui laudantium voluptates aperiam corrupti earum! Dolorem, quas sit. Quos ratione dolorum ipsum est odit, deserunt perspiciatis similique!</p>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
